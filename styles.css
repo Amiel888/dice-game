@@ -1,0 +1,71 @@
+.container {
+  width: 70%;
+  margin: auto;
+  text-align: center;
+}
+
+.dice {
+  text-align: center;
+  display: inline-block;
+
+}
+
+body {
+  background-color: #393E46;
+}
+
+h1 {
+  margin: 30px;
+  font-family: 'Lobster', cursive;
+  text-shadow: 5px 0 #232931;
+  font-size: 8rem;
+  color: #4ECCA3;
+}
+
+p {
+  font-size: 2rem;
+  color: #4ECCA3;
+  font-family: 'Indie Flower', cursive;
+}
+
+img {
+  width: 80%;
+}
+
+footer {
+  margin-top: 5%;
+  color: #EEEEEE;
+  text-align: center;
+  font-family: 'Indie Flower', cursive;
+
+}
+
+#rollButton {
+  background-color: #4ECCA3;       /* nice green accent */
+  color: #232931;                  /* dark text for contrast */
+  font-size: 1.5rem;               /* readable text */
+  font-family: 'Indie Flower', cursive; /* matches your theme */
+  padding: 0.8rem 2rem;            /* vertical & horizontal padding */
+  border: none;                    /* remove default border */
+  border-radius: 12px;             /* rounded corners */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2); /* subtle shadow */
+  cursor: pointer;                 /* pointer on hover */
+  transition: all 0.2s ease;       /* smooth hover effect */
+  margin-top: 2rem;                /* spacing from dice */
+  display:block;
+  margin-left:40%;
+}
+
+/* Hover effect */
+#rollButton:hover {
+  background-color: #3AA78E;       /* slightly darker green */
+  transform: translateY(-2px);     /* subtle lift */
+  box-shadow: 0 6px 10px rgba(0,0,0,0.3); /* stronger shadow */
+}
+
+h2{
+  margin:0;
+  font-size: 2rem;
+  color: #4ECCA3;
+  font-family: 'Indie Flower', cursive;
+}
